@@ -325,7 +325,8 @@ main {
   border-bottom: 1px solid var(--glass-border);
 }
 
-.doc-tab {
+.doc-tab,
+.document-content a.doc-tab {
   display: inline-flex;
   align-items: center;
   gap: 0.5rem;
@@ -333,25 +334,28 @@ main {
   border-radius: 12px;
   background: rgba(255, 255, 255, 0.04);
   border: 1px solid var(--card-border);
-  color: var(--text-muted);
-  text-decoration: none;
+  color: var(--text-muted) !important;
+  text-decoration: none !important;
   font-size: 0.9rem;
   font-weight: 500;
   transition: all 0.2s ease;
 }
 
-.doc-tab:hover {
+.doc-tab:hover,
+.document-content a.doc-tab:hover {
   background: rgba(255, 255, 255, 0.08);
-  color: #fff;
+  color: #ffffff !important;
   border-color: rgba(255, 255, 255, 0.2);
-  text-decoration: none;
+  text-decoration: none !important;
 }
 
-.doc-tab.active {
+.doc-tab.active,
+.document-content a.doc-tab.active {
   background: var(--primary-color);
-  color: #fff;
+  color: #ffffff !important;
   border-color: var(--primary-color);
   box-shadow: 0 4px 12px rgba(59, 130, 246, 0.3);
+  text-decoration: none !important;
 }
 
 /* Document Info Boxes */
@@ -455,46 +459,68 @@ main {
   background: rgba(255, 255, 255, 0.08);
 }
 
-.btn-primary {
+.btn-primary,
+a.btn-primary,
+.document-content a.btn-primary,
+.glass-card a.btn-primary,
+.apps-section a.btn-primary {
   display: inline-flex;
   align-items: center;
+  justify-content: center;
   gap: 0.5rem;
   padding: 0.75rem 1.5rem;
   background: var(--primary-color);
-  color: #fff;
+  color: #ffffff !important;
   border: none;
   border-radius: 10px;
   font-weight: 600;
   font-size: 0.95rem;
   cursor: pointer;
-  text-decoration: none;
-  transition: background-color 0.2s;
+  text-decoration: none !important;
+  transition: all 0.2s ease;
+  box-shadow: 0 4px 14px rgba(59, 130, 246, 0.35);
 }
 
-.btn-primary:hover {
+.btn-primary:hover,
+a.btn-primary:hover,
+.document-content a.btn-primary:hover,
+.glass-card a.btn-primary:hover,
+.apps-section a.btn-primary:hover {
   background: var(--primary-hover);
-  text-decoration: none;
+  color: #ffffff !important;
+  text-decoration: none !important;
+  transform: translateY(-1px);
+  box-shadow: 0 6px 20px rgba(59, 130, 246, 0.45);
 }
 
-.btn-secondary {
+.btn-secondary,
+a.btn-secondary,
+.document-content a.btn-secondary,
+.glass-card a.btn-secondary {
   display: inline-flex;
   align-items: center;
+  justify-content: center;
   gap: 0.5rem;
   padding: 0.75rem 1.5rem;
-  background: rgba(255, 255, 255, 0.06);
+  background: rgba(255, 255, 255, 0.08);
   border: 1px solid var(--card-border);
-  color: #fff;
+  color: #ffffff !important;
   border-radius: 10px;
   font-weight: 600;
   font-size: 0.95rem;
   cursor: pointer;
-  text-decoration: none;
-  transition: all 0.2s;
+  text-decoration: none !important;
+  transition: all 0.2s ease;
 }
 
-.btn-secondary:hover {
-  background: rgba(255, 255, 255, 0.12);
-  text-decoration: none;
+.btn-secondary:hover,
+a.btn-secondary:hover,
+.document-content a.btn-secondary:hover,
+.glass-card a.btn-secondary:hover {
+  background: rgba(255, 255, 255, 0.16);
+  color: #ffffff !important;
+  text-decoration: none !important;
+  border-color: rgba(255, 255, 255, 0.3);
 }
 
 /* Footer */
