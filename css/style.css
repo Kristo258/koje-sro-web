@@ -444,25 +444,33 @@ main {
   color: var(--accent-color);
 }
 
-/* Numbered Workflow / Capabilities List */
-.numbered-list {
+/* Numbered Workflow / Ranked Features List */
+.features-top {
   display: grid;
   grid-template-columns: 1fr;
-  gap: 2rem;
+  gap: 1.5rem;
+  margin-bottom: 2.25rem;
 }
 
-@media (min-width: 720px) {
-  .numbered-list {
+@media (min-width: 760px) {
+  .features-top {
     grid-template-columns: repeat(2, minmax(0, 1fr));
-    gap: 2.25rem 3.5rem;
+    gap: 2rem;
   }
 }
 
-.numbered-item {
-  display: grid;
-  grid-template-columns: auto 1fr;
-  gap: 1.1rem;
-  align-items: start;
+.feature-lead {
+  border-top: 2px solid var(--accent-color);
+  padding-top: 1.35rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.55rem;
+}
+
+.feature-meta {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
 }
 
 .item-index {
@@ -473,17 +481,60 @@ main {
   line-height: 1.3;
 }
 
-.numbered-item h3 {
-  font-size: 1.15rem;
+.feature-role {
+  font-size: 0.8rem;
+  font-weight: 600;
+  color: var(--text-muted);
+}
+
+.feature-lead h3 {
+  font-size: 1.3rem;
   font-weight: 700;
   color: #ffffff;
+  line-height: 1.25;
+}
+
+.feature-lead p {
+  color: var(--text-muted);
+  font-size: 0.98rem;
+  max-width: 54ch;
+  text-wrap: pretty;
+}
+
+.numbered-list {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 1.65rem;
+}
+
+@media (min-width: 720px) {
+  .numbered-list {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 1.85rem 3rem;
+  }
+}
+
+.numbered-item {
+  display: grid;
+  grid-template-columns: auto 1fr;
+  gap: 1rem;
+  align-items: start;
+  border-top: 1px solid var(--border-color);
+  padding-top: 1.15rem;
+}
+
+.numbered-item h3 {
+  font-size: 1.08rem;
+  font-weight: 700;
+  color: #ffffff;
+  margin-top: 0.2rem;
   margin-bottom: 0.35rem;
 }
 
 .numbered-item p {
   color: var(--text-muted);
-  font-size: 0.96rem;
-  max-width: 48ch;
+  font-size: 0.94rem;
+  max-width: 50ch;
   text-wrap: pretty;
 }
 
