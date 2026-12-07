@@ -4,122 +4,198 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>kojé s.r.o. | Vývoj inovatívnych mobilných aplikácií</title>
-    <meta name="description" content="Sme technologická spoločnosť zameraná na vývoj inovatívnych mobilných aplikácií.">
+    <meta http-equiv="Content-Security-Policy" content="default-src 'self'; style-src 'self'; img-src 'self' data:; font-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self';">
+    <meta name="referrer" content="strict-origin-when-cross-origin">
+    <title>kojé | Lokálny trh služieb a firemné informácie kojé s. r. o.</title>
+    <meta name="description" content="Mobilná aplikácia kojé spája zákazníkov s overenými živnostníkmi a malými firmami priamo na mape v okolí. Oficiálna stránka spoločnosti kojé s. r. o.">
+    <link rel="icon" type="image/png" href="images/koje-app-icon.png">
     <link rel="stylesheet" href="css/style.css">
 </head>
 
 <body>
-    <div class="bg-gradients">
-        <div class="gradient-blob blob-1"></div>
-        <div class="gradient-blob blob-2"></div>
-    </div>
+    <a href="#main-content" class="skip-link">Preskočiť na hlavný obsah</a>
 
-    <nav>
-        <div class="container nav-content">
-            <a href="/" class="logo">kojé</a>
-            <div class="nav-links">
-                <a href="/" class="active">Domov</a>
-                <a href="/marketplace/">Kojé Marketplace</a>
-                <a href="support.html">Podpora</a>
-                <div class="lang-switch">
-                    <a href="/" class="active">SK</a>
-                    <a href="/en/">EN</a>
-                </div>
-            </div>
-        </div>
-    </nav>
-
-    <main>
-        <div class="container">
-            <div class="hero">
-                <h1>Naše mobilné aplikácie</h1>
-                <p>Zastrešujeme vývoj a správu aplikácií kojé a TrustPact pre platformy iOS a Android.</p>
-            </div>
-
-            <div class="apps-section" style="width: 100%; max-width: 900px; margin: 0 auto 6rem auto;">
-                <div class="app-feature" style="display: flex; align-items: center; gap: 4rem; margin-bottom: 6rem; flex-wrap: wrap;">
-                    <div style="flex: 1; min-width: 300px; text-align: left;">
-                        <h2 style="font-size: 2.5rem; margin-bottom: 1rem; color: #fff;">kojé</h2>
-                        <p style="font-size: 1.15rem; color: var(--text-muted); margin-bottom: 1.5rem;">Inovatívne trhovisko a správa lokálnych služieb.</p>
-                        <a href="/marketplace/" class="btn-primary" style="font-size: 0.9rem; padding: 0.6rem 1.2rem;">Podmienky a ochrana súkromia &rarr;</a>
-                    </div>
-                    <div style="flex: 1; min-width: 300px; display: flex; justify-content: center; align-items: center;">
-                        <div style="font-size: 5rem; font-weight: bold; color: #fff; letter-spacing: -2px; padding: 2rem 4rem; background: rgba(255,255,255,0.05); border-radius: 24px; box-shadow: 0 20px 40px rgba(0,0,0,0.2); border: 1px solid var(--glass-border);">kojé</div>
-                    </div>
-                </div>
-
-                <div class="app-feature" style="display: flex; align-items: center; gap: 4rem; margin-bottom: 2rem; flex-wrap: wrap-reverse;">
-                    <div style="flex: 1; min-width: 300px; display: flex; justify-content: center;">
-                        <img src="images/trustpact-screen.png" alt="TrustPact screenshot" style="max-height: 500px; width: auto; max-width: 100%; border-radius: 24px; object-fit: contain; box-shadow: 0 20px 40px rgba(0,0,0,0.4); border: 1px solid var(--glass-border);">
-                    </div>
-                    <div style="flex: 1; min-width: 300px; text-align: left;">
-                        <h2 style="font-size: 2.5rem; margin-bottom: 1rem; color: #fff;">TrustPact</h2>
-                        <p style="font-size: 1.15rem; color: var(--text-muted);">Bezpečná platforma na budovanie digitálnej dôvery a dohôd.</p>
+    <header>
+        <nav aria-label="Hlavná navigácia">
+            <div class="container nav-content">
+                <a href="/" class="logo" aria-label="kojé domov">
+                    <span>kojé</span>
+                    <span class="logo-bar" aria-hidden="true"></span>
+                </a>
+                <div class="nav-links">
+                    <a href="/" class="active" aria-current="page">Domov</a>
+                    <a href="/marketplace/">Kojé Marketplace</a>
+                    <a href="/support.html">Podpora</a>
+                    <div class="lang-switch" aria-label="Prepínač jazyka">
+                        <a href="/" class="active" aria-current="true">SK</a>
+                        <a href="/en/" hreflang="en" lang="en">EN</a>
                     </div>
                 </div>
             </div>
+        </nav>
+    </header>
 
-            <div class="info-grid">
-                <div class="glass-card">
-                    <h3>
-                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor"
-                            stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                            <path
-                                d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z">
-                            </path>
-                            <polyline points="3.27 6.96 12 12.01 20.73 6.96"></polyline>
-                            <line x1="12" y1="22.08" x2="12" y2="12"></line>
-                        </svg>
-                        Firemné údaje
-                    </h3>
-                    <p><strong>Obchodné meno</strong> kojé s. r. o.</p>
-                    <p><strong>IČO</strong> 57629251</p>
-                    <p><strong>Deň zápisu</strong> 1. júl 2026</p>
+    <main id="main-content" tabindex="-1">
+        <section class="hero-section">
+            <div class="container hero-grid">
+                <div class="hero-copy">
+                    <h1>Lokálny trh služieb priamo na mape</h1>
+                    <p class="hero-lead">
+                        Mobilná aplikácia kojé spája ľudí, ktorí hľadajú spoľahlivú pomoc v okolí, s miestnymi živnostníkmi a malými firmami. Ponuky, dopyty aj komunikáciu vybavíte priamo v aplikácii bez provízií za sprostredkovanie.
+                    </p>
+                    <div class="cta-group">
+                        <a href="https://play.google.com/store/apps/details?id=com.koje.app" class="btn-store" target="_blank" rel="noopener noreferrer">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                                <path d="M3.61 1.814L13.793 12 3.61 22.186a.996.996 0 0 1-.61-.92V2.734a1 1 0 0 1 .61-.92zm10.89 10.893l2.302 2.302-10.937 6.333 8.635-8.635zm3.199-3.198l2.807 1.626a1 1 0 0 1 0 1.73l-2.808 1.626L15.206 12l2.493-2.491zM5.864 2.658L16.8 8.99l-2.302 2.302-8.634-8.634z"/>
+                            </svg>
+                            Stiahnuť na Google Play
+                        </a>
+                        <a href="/marketplace/" class="btn-outline">Podmienky a súkromie</a>
+                    </div>
+                    <p class="platform-note">Dostupné pre Android na Google Play. Verzia pre iOS je v príprave.</p>
                 </div>
 
-                <div class="glass-card">
-                    <h3>
-                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor"
-                            stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                            <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
-                            <circle cx="12" cy="10" r="3"></circle>
-                        </svg>
-                        Sídlo spoločnosti
-                    </h3>
-                    <p><strong>Ulica a číslo</strong> Bauerova 1205/7</p>
-                    <p><strong>PSČ a mesto</strong> 040 23 Košice</p>
-                    <p><strong>Mestská časť</strong> Sídlisko KVP, Slovensko</p>
+                <aside class="app-showcase" aria-label="Prehľad aplikácie kojé">
+                    <div class="app-showcase-header">
+                        <img src="images/koje-app-icon.png" alt="Ikona aplikácie kojé" class="app-icon" width="72" height="72">
+                        <div class="app-showcase-title">
+                            <h2>kojé</h2>
+                            <p>Lokálny trh služieb pre Slovensko</p>
+                        </div>
+                    </div>
+                    <ul class="app-summary-list">
+                        <li>Interaktívna mapa poskytovateľov a zákazníckych dopytov</li>
+                        <li>Automatické overenie podnikateľov cez IČO</li>
+                        <li>Priamy chat a prehľadná správa objednávok</li>
+                        <li>Približná poloha na mape bez zverejnenia súkromnej adresy</li>
+                    </ul>
+                </aside>
+            </div>
+        </section>
+
+        <section class="page-section" aria-labelledby="who-is-it-for">
+            <div class="container">
+                <div class="section-header">
+                    <h2 id="who-is-it-for">Pre koho je aplikácia určená</h2>
+                    <p>Jedna aplikácia pre oba svety: pre ľudí, ktorí potrebujú prácu urobiť, aj pre majstrov, ktorí ju ponúkajú.</p>
                 </div>
 
-                <div class="glass-card">
-                    <h3>
-                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor"
-                            stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                            <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z">
-                            </path>
-                            <polyline points="22,6 12,13 2,6"></polyline>
-                        </svg>
-                        Kontakt
-                    </h3>
-                    <p><strong>E-mail (Podpora)</strong> <a href="mailto:info@koje.sk">info@koje.sk</a></p>
-                    <p><strong>Web</strong> <a href="https://koje.sk">koje.sk</a></p>
+                <div class="audience-grid">
+                    <article class="audience-card">
+                        <span class="audience-label">Pre zákazníkov</span>
+                        <h3>Keď hľadáte majstra alebo službu nablízku</h3>
+                        <p>Namiesto zdĺhavého obvolávania kontaktov vidíte dostupných poskytovateľov priamo okolo seba.</p>
+                        <ul class="audience-points">
+                            <li>Vyhľadávanie na mape podľa vzdialenosti a typu služby</li>
+                            <li>Zadanie nezáväzného dopytu s popisom, termínom a rozpočtom</li>
+                            <li>Porovnanie ponúk v chate a overené hodnotenia od ostatných zákazníkov</li>
+                        </ul>
+                    </article>
+
+                    <article class="audience-card audience-provider">
+                        <span class="audience-label">Pre živnostníkov a malé firmy</span>
+                        <h3>Keď chcete zákazky vo svojom okolí bez provízií</h3>
+                        <p>Zviditeľnite svoje služby v meste a okolí a reagujte priamo na reálne požiadavky ľudí nablízku.</p>
+                        <ul class="audience-points">
+                            <li>Rýchla registrácia s automatickým overením firemných údajov cez IČO</li>
+                            <li>Prehľad otvorených dopytov na mape s možnosťou poslať ponuku</li>
+                            <li>Súkromie pod kontrolou: na mape sa zobrazuje len približná poloha</li>
+                            <li>Dohoda so zákazníkom napriamo bez poplatkov za sprostredkovanie</li>
+                        </ul>
+                    </article>
                 </div>
             </div>
-        </div>
+        </section>
+
+        <section class="page-section" aria-labelledby="how-it-helps">
+            <div class="container">
+                <div class="section-header">
+                    <h2 id="how-it-helps">Na čo kojé slúži v praxi</h2>
+                    <p>Od prvého dopytu po dokončenú objednávku máte celú dohodu v jednom vlákne.</p>
+                </div>
+
+                <div class="capabilities-grid">
+                    <div class="capability-item">
+                        <h3>Mapa služieb a dopytov</h3>
+                        <p>Zákazníci vidia poskytovateľov vo svojom okolí a poskytovatelia zas aktuálne dopyty, na ktoré vedia ihneď reagovať.</p>
+                    </div>
+                    <div class="capability-item">
+                        <h3>Asistencia pri hľadaní a ponukách</h3>
+                        <p>Vstavaný asistent pomôže zákazníkovi nájsť správnu kategóriu služby a poskytovateľovi predvyplniť návrh ponuky podľa jeho profilu.</p>
+                    </div>
+                    <div class="capability-item">
+                        <h3>Chat, cenová ponuka a objednávka</h3>
+                        <p>Všetky detaily práce, cena, zahrnutý materiál aj termín ostávajú zapísané v chate a objednávke.</p>
+                    </div>
+                    <div class="capability-item">
+                        <h3>Obojstranné hodnotenia</h3>
+                        <p>Po dokončení zákazky sa hodnotia obe strany, čo pomáha udržiavať férové prostredie pre zákazníkov aj majstrov.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="page-section" aria-labelledby="company-info">
+            <div class="container">
+                <div class="section-header">
+                    <h2 id="company-info">Prevádzkovateľ a firemné údaje</h2>
+                    <p>Aplikáciu kojé vyvíja a prevádzkuje slovenská spoločnosť kojé s. r. o.</p>
+                </div>
+
+                <div class="info-grid">
+                    <div class="glass-card">
+                        <h3>
+                            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                <path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"></path>
+                                <polyline points="3.27 6.96 12 12.01 20.73 6.96"></polyline>
+                                <line x1="12" y1="22.08" x2="12" y2="12"></line>
+                            </svg>
+                            Firemné údaje
+                        </h3>
+                        <p><strong>Obchodné meno</strong> kojé s. r. o.</p>
+                        <p><strong>IČO</strong> 57629251</p>
+                        <p><strong>Deň zápisu</strong> 1. júl 2026</p>
+                    </div>
+
+                    <div class="glass-card">
+                        <h3>
+                            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
+                                <circle cx="12" cy="10" r="3"></circle>
+                            </svg>
+                            Sídlo spoločnosti
+                        </h3>
+                        <p><strong>Ulica a číslo</strong> Bauerova 1205/7</p>
+                        <p><strong>PSČ a mesto</strong> 040 23 Košice</p>
+                        <p><strong>Štát</strong> Slovenská republika</p>
+                    </div>
+
+                    <div class="glass-card">
+                        <h3>
+                            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path>
+                                <polyline points="22,6 12,13 2,6"></polyline>
+                            </svg>
+                            Kontakt a podpora
+                        </h3>
+                        <p><strong>E-mail (Podpora)</strong> <a href="mailto:info@koje.sk">info@koje.sk</a></p>
+                        <p><strong>Web</strong> <a href="https://koje.sk">koje.sk</a></p>
+                        <p><strong>Centrum pomoci</strong> <a href="/support.html">Podpora používateľov</a></p>
+                    </div>
+                </div>
+            </div>
+        </section>
     </main>
 
     <footer>
-        <div class="container">
+        <div class="container footer-inner">
             <p>&copy; 2026 kojé s. r. o. Všetky práva vyhradené.</p>
-            <p style="margin-top: 10px;">
-                <a href="/marketplace/"
-                    style="color: var(--text-muted); text-decoration: none; margin: 0 10px;">Kojé Marketplace (Podmienky a súkromie)</a> |
-                <a href="privacy-policy.html"
-                    style="color: var(--text-muted); text-decoration: none; margin: 0 10px;">Všeobecná ochrana osobných údajov</a> |
-                <a href="terms-of-service.html"
-                    style="color: var(--text-muted); text-decoration: none; margin: 0 10px;">Podmienky používania</a>
-            </p>
+            <div class="footer-links">
+                <a href="/marketplace/">Kojé Marketplace (Podmienky a súkromie)</a>
+                <a href="/privacy-policy.html">Všeobecná ochrana osobných údajov</a>
+                <a href="/terms-of-service.html">Podmienky používania</a>
+                <a href="/support.html">Podpora</a>
+            </div>
         </div>
     </footer>
 </body>
