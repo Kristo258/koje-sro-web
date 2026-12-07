@@ -459,6 +459,63 @@ main {
   text-wrap: pretty;
 }
 
+/* App Screenshots Showcase */
+.screens-grid {
+  display: flex;
+  gap: 1.25rem;
+  overflow-x: auto;
+  scroll-snap-type: x mandatory;
+  overscroll-behavior-x: contain;
+  padding-bottom: 0.75rem;
+  -webkit-overflow-scrolling: touch;
+}
+
+.screen-card {
+  flex: 0 0 min(74vw, 240px);
+  scroll-snap-align: start;
+  display: flex;
+  flex-direction: column;
+  gap: 0.85rem;
+}
+
+.screen-shot {
+  width: 100%;
+  height: auto;
+  aspect-ratio: 468 / 1024;
+  border-radius: var(--radius-md);
+  border: 1px solid var(--border-color);
+  display: block;
+  object-fit: cover;
+}
+
+.screen-card h3 {
+  font-size: 1.02rem;
+  font-weight: 700;
+  color: #ffffff;
+  line-height: 1.25;
+}
+
+.screen-card p {
+  font-size: 0.9rem;
+  color: var(--text-muted);
+  line-height: 1.5;
+  text-wrap: pretty;
+}
+
+@media (min-width: 960px) {
+  .screens-grid {
+    display: grid;
+    grid-template-columns: repeat(5, minmax(0, 1fr));
+    gap: 1.15rem;
+    overflow-x: visible;
+    padding-bottom: 0;
+  }
+
+  .screen-card {
+    flex: initial;
+  }
+}
+
 /* Company Details Strip */
 .company-strip {
   display: grid;
