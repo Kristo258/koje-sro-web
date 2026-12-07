@@ -4,8 +4,10 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; font-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self';">
+    <meta name="referrer" content="strict-origin-when-cross-origin">
     <title>Withdrawal Form | kojé – local service marketplace</title>
-    <meta name="description" content="Model withdrawal form for consumers under EU Directive 2011/83/EU and Slovak Act No. 102/2014 Coll.">
+    <meta name="description" content="Model withdrawal form for consumers under EU Directive 2011/83/EU and Slovak Act No. 108/2024 Coll. on Consumer Protection">
     <link rel="stylesheet" href="../../css/style.css">
 </head>
 
@@ -43,7 +45,7 @@
                 </div>
 
                 <h1>Model Withdrawal Form</h1>
-                <span class="last-updated">Application: <strong>kojé – local service marketplace</strong> | Pursuant to Directive 2011/83/EU & Slovak Act No. 102/2014 Coll.</span>
+                <span class="last-updated">Application: <strong>kojé – local service marketplace</strong> | Pursuant to Directive 2011/83/EU & Slovak Act No. 108/2024 Coll. on Consumer Protection</span>
 
                 <div class="doc-box">
                     <p><em>(Complete and return this form only if you wish to withdraw from the contract within the statutory 14-day period.)</em></p>
@@ -83,7 +85,7 @@
                     </div>
 
                     <div style="margin-top: 2rem; display: flex; gap: 1rem; flex-wrap: wrap;">
-                        <button type="button" class="btn-primary" onclick="window.print()">
+                        <button type="button" class="btn-primary" data-print-trigger>
                             <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 6 2 18 2 18 9"></polyline><path d="M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2"></path><rect x="6" y="14" width="12" height="8"></rect></svg>
                             Print / Save as PDF
                         </button>
@@ -117,6 +119,7 @@
             </p>
         </div>
     </footer>
+    <script src="/js/print.js" defer></script>
 </body>
 
 </html>

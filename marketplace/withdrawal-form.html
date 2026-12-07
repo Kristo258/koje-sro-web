@@ -4,8 +4,10 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; font-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self';">
+    <meta name="referrer" content="strict-origin-when-cross-origin">
     <title>Formulár na odstúpenie od zmluvy | kojé – lokálny trh služieb</title>
-    <meta name="description" content="Vzorový formulár na odstúpenie od zmluvy pre zákazníkov platformy kojé v zmysle Zákona č. 102/2014 Z. z.">
+    <meta name="description" content="Vzorový formulár na odstúpenie od zmluvy pre zákazníkov platformy kojé v zmysle Zákona č. 108/2024 Z. z.">
     <link rel="stylesheet" href="../css/style.css">
 </head>
 
@@ -43,7 +45,7 @@
                 </div>
 
                 <h1>Vzorový formulár na odstúpenie od zmluvy</h1>
-                <span class="last-updated">Aplikácia: <strong>kojé – lokálny trh služieb</strong> | Podľa Zákona č. 102/2014 Z. z., § 10 ods. 4</span>
+                <span class="last-updated">Aplikácia: <strong>kojé – lokálny trh služieb</strong> | Podľa Zákona č. 108/2024 Z. z.</span>
 
                 <div class="doc-box">
                     <p><em>(Tento formulár vyplňte a zašlite len v prípade, že si ako spotrebiteľ želáte odstúpiť od zmluvy o poskytnutí služby v zákonnej 14-dňovej lehote.)</em></p>
@@ -83,7 +85,7 @@
                     </div>
 
                     <div style="margin-top: 2rem; display: flex; gap: 1rem; flex-wrap: wrap;">
-                        <button type="button" class="btn-primary" onclick="window.print()">
+                        <button type="button" class="btn-primary" data-print-trigger>
                             <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 6 2 18 2 18 9"></polyline><path d="M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2"></path><rect x="6" y="14" width="12" height="8"></rect></svg>
                             Vytlačiť / Uložiť ako PDF
                         </button>
@@ -97,7 +99,7 @@
                 <h2>Ako prebieha vybavenie odstúpenia</h2>
                 <ul>
                     <li>Po odoslaní formulára na e-mail <a href="mailto:support@koje.sk">support@koje.sk</a> alebo prostredníctvom sekcie Sťažnosti v aplikácii vám bezodkladne potvrdíme prijatie.</li>
-                    <li>Odstúpenie od zmluvy bude spracované v súlade so Zákonom č. 102/2014 Z. z. a Zákonom č. 250/2007 Z. z. o ochrane spotrebiteľa najneskôr do 14 dní.</li>
+                    <li>Odstúpenie od zmluvy bude spracované v súlade so Zákonom č. 108/2024 Z. z. o ochrane spotrebiteľa najneskôr do 14 dní.</li>
                     <li>V prípade otázok nás kedykoľvek kontaktujte na <a href="mailto:support@koje.sk">support@koje.sk</a>.</li>
                 </ul>
             </div>
@@ -117,6 +119,7 @@
             </p>
         </div>
     </footer>
+    <script src="/js/print.js" defer></script>
 </body>
 
 </html>

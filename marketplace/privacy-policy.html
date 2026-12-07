@@ -4,6 +4,8 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; font-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self';">
+    <meta name="referrer" content="strict-origin-when-cross-origin">
     <title>Pravidlá ochrany súkromia | kojé – lokálny trh služieb</title>
     <meta name="description" content="Pravidlá ochrany súkromia a spracúvania osobných údajov pre mobilnú aplikáciu kojé – lokálny trh služieb.">
     <link rel="stylesheet" href="../css/style.css">
@@ -43,7 +45,7 @@
                 </div>
 
                 <h1>Zásady ochrany osobných údajov <span class="badge">kojé - lokálny trh služieb</span></h1>
-                <span class="last-updated">Aplikácia: <strong>kojé – lokálny trh služieb</strong> | Posledná aktualizácia: 17. august 2026</span>
+                <span class="last-updated">Aplikácia: <strong>kojé – lokálny trh služieb</strong> | Posledná aktualizácia: 7. december 2026</span>
 
                 <div class="doc-box">
                     <h4>Prehľad v skratke</h4>
@@ -73,7 +75,7 @@
                         </ul>
                     </li>
                     <li><strong>Fotografie a multimediálny obsah (Kamera & Úložisko):</strong> Fotografie poškodenia alebo priestoru nahrávané zákazníkom pri zadávaní dopytu, fotografie portfólia prác poskytovateľa a prílohy v chate. Tieto súbory sú bezpečne uložené v cloudovom úložisku Cloudflare R2.</li>
-                    <li><strong>AI Analýza a Bezpečnostná moderácia:</strong> Popisy dopytov a nahrávané fotografie sú automaticky analyzované umelou inteligenciou (Google Gemini AI) s cieľom navrhnúť vhodnú kategóriu služby a zabezpečiť moderáciu obsahu (detekcia explicitného, násilného alebo nelegálneho materiálu). AI službám nie sú poskytované žiadne osobné identifikačné údaje, iba samotný posudzovaný obsah.</li>
+                    <li><strong>AI Analýza a Bezpečnostná moderácia:</strong> Popisy dopytov a nahrávané fotografie sú automaticky analyzované modelmi umelej inteligencie (Groq, OpenRouter, Cloudflare Workers AI) s cieľom navrhnúť vhodnú kategóriu služby a zabezpečiť moderáciu obsahu (detekcia explicitného, násilného alebo nelegálneho materiálu). AI službám nie sú poskytované žiadne osobné identifikačné údaje, iba samotný posudzovaný obsah.</li>
                     <li><strong>Komunikácia v chate:</strong> Správy a prílohy odosielané v rámci dopytov a objednávok sú šifrované a uchovávané na účely poskytovania podpory, doručovania zákaziek a riešenia prípadných sporov.</li>
                     <li><strong>Technické údaje a notifikácie:</strong> Identifikátory zariadenia, IP adresa, verzia operačného systému a FCM tokeny pre doručovanie Push notifikácií (upozornenia na nové správy, cenové ponuky a stav rezervácií).</li>
                 </ul>
@@ -102,7 +104,7 @@
                         <tbody>
                             <tr>
                                 <td><strong>Google LLC (Firebase / Google Cloud)</strong></td>
-                                <td>Autentifikácia používateľov, Push notifikácie (FCM), databáza a Google Gemini AI moderácia.</td>
+                                <td>Autentifikácia používateľov (Firebase Auth), Push notifikácie (FCM) a cloudové služby.</td>
                                 <td>EÚ / USA (SCC)</td>
                             </tr>
                             <tr>
@@ -116,8 +118,18 @@
                                 <td>Slovensko (EÚ)</td>
                             </tr>
                             <tr>
-                                <td><strong>Railway Corp.</strong></td>
-                                <td>Bezpečný cloudový hosting backendového servera a databázy.</td>
+                                <td><strong>Oracle Cloud Infrastructure (OCI)</strong></td>
+                                <td>Cloudový hosting aplikačného servera a databázy PostgreSQL (región Frankfurt).</td>
+                                <td>Nemecko (EÚ)</td>
+                            </tr>
+                            <tr>
+                                <td><strong>Groq / OpenRouter / Cloudflare Workers AI</strong></td>
+                                <td>AI kategorizácia dopytov, návrhy ponúk a bezpečnostná moderácia obsahu bez zasielania osobných údajov.</td>
+                                <td>EÚ / USA (SCC)</td>
+                            </tr>
+                            <tr>
+                                <td><strong>RevenueCat, Inc.</strong></td>
+                                <td>Správa predplatných v aplikácii a overovanie nákupov cez Google Play Billing.</td>
                                 <td>EÚ / USA (SCC)</td>
                             </tr>
                             <tr>
@@ -150,7 +162,7 @@
                     <li><strong>Právo na obmedzenie spracúvania (čl. 18 GDPR)</strong> a <strong>Právo na prenosnosť údajov (čl. 20 GDPR)</strong>.</li>
                     <li><strong>Právo namietať proti spracúvaniu (čl. 21 GDPR)</strong> a <strong>Právo odvolať súhlas</strong> (napr. pre lokalizačné služby v nastaveniach vášho telefónu).</li>
                 </ul>
-                <p>Ak sa domnievate, že pri spracúvaní vašich osobných údajov došlo k porušeniu predpisov, máte právo podať sťažnosť dozornému orgánu: <strong>Úrad na ochranu osobných údajov Slovenskej republiky</strong>, Hraničná 12, 820 07 Bratislava 27, <a href="https://dataprotection.gov.sk" target="_blank" rel="noopener">dataprotection.gov.sk</a>.</p>
+                <p>Ak sa domnievate, že pri spracúvaní vašich osobných údajov došlo k porušeniu predpisov, máte právo podať sťažnosť dozornému orgánu: <strong>Úrad na ochranu osobných údajov Slovenskej republiky</strong>, Hraničná 12, 820 07 Bratislava 27, <a href="https://dataprotection.gov.sk" target="_blank" rel="noopener noreferrer">dataprotection.gov.sk</a>.</p>
 
                 <h2>7. Bezpečnosť údajov</h2>
                 <p>Bezpečnosť vašich osobných údajov berieme s maximálnou vážnosťou. V súlade s čl. 32 GDPR uplatňujeme primerané technické a organizačné bezpečnostné opatrenia na ochranu údajov pred neoprávneným prístupom, zmenou, zverejnením, stratou alebo zničením. Tieto opatrenia zahŕňajú zabezpečený a šifrovaný prenos údajov cez sieť, viacúrovňové riadenie prístupových práv, ochranu infraštruktúry a bezpečné ukladanie dát v certifikovaných dátových centrách.</p>

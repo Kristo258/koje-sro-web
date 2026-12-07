@@ -4,6 +4,8 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; font-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self';">
+    <meta name="referrer" content="strict-origin-when-cross-origin">
     <title>Privacy Policy | kojé – local service marketplace</title>
     <meta name="description" content="Privacy policy and personal data processing for the mobile application kojé – local service marketplace.">
     <link rel="stylesheet" href="../../css/style.css">
@@ -43,7 +45,7 @@
                 </div>
 
                 <h1>Privacy Policy <span class="badge">kojé - local services marketplace</span></h1>
-                <span class="last-updated">Application: <strong>kojé – local service marketplace</strong> | Last updated: August 17, 2026</span>
+                <span class="last-updated">Application: <strong>kojé – local service marketplace</strong> | Last updated: December 7, 2026</span>
 
                 <div class="doc-box">
                     <h4>Overview</h4>
@@ -72,7 +74,7 @@
                         </ul>
                     </li>
                     <li><strong>Photos and Camera (Storage & Media):</strong> Photos of damaged items/spaces uploaded by customers for AI problem analysis, portfolio photos of completed work, and chat attachments. Stored securely on Cloudflare R2.</li>
-                    <li><strong>AI Content Analysis & Moderation:</strong> Request text and uploaded images are processed by Google Gemini AI to suggest appropriate service categories and to perform safety moderation (detecting explicit, offensive, or illegal content). No personal identifiers are transmitted to AI models.</li>
+                    <li><strong>AI Content Analysis & Moderation:</strong> Request text and uploaded images are processed by AI models (Groq, OpenRouter, Cloudflare Workers AI) to suggest appropriate service categories and to perform safety moderation (detecting explicit, offensive, or illegal content). No personal identifiers are transmitted to AI models.</li>
                     <li><strong>Encrypted Chat Communications:</strong> Direct chat messages and booking offers are encrypted and stored for support, order execution, and dispute resolution.</li>
                     <li><strong>Technical Data & Push Notifications:</strong> Device tokens, IP addresses, OS version, and Firebase Cloud Messaging (FCM) tokens to notify users about messages, bids, and order status updates.</li>
                 </ul>
@@ -98,7 +100,7 @@
                         <tbody>
                             <tr>
                                 <td><strong>Google LLC (Firebase / Cloud)</strong></td>
-                                <td>Authentication, Push notifications (FCM), Database, Gemini AI safety screening.</td>
+                                <td>User authentication (Firebase Auth), Push notifications (FCM), and cloud services.</td>
                                 <td>EU / USA (SCC)</td>
                             </tr>
                             <tr>
@@ -129,7 +131,7 @@
 
                 <h2>6. Your Rights Under GDPR</h2>
                 <p>Under the GDPR, you have the right to access (Art. 15), rectification (Art. 16), erasure (Art. 17), restriction of processing (Art. 18), data portability (Art. 20), and the right to object (Art. 21).</p>
-                <p>If you believe your rights have been violated, you have the right to lodge a complaint with the supervisory authority: <strong>Office for Personal Data Protection of the Slovak Republic</strong> (<a href="https://dataprotection.gov.sk" target="_blank" rel="noopener">dataprotection.gov.sk</a>).</p>
+                <p>If you believe your rights have been violated, you have the right to lodge a complaint with the supervisory authority: <strong>Office for Personal Data Protection of the Slovak Republic</strong> (<a href="https://dataprotection.gov.sk" target="_blank" rel="noopener noreferrer">dataprotection.gov.sk</a>).</p>
 
                 <h2>7. Data Security</h2>
                 <p>We take the security of your personal data very seriously. In accordance with Art. 32 GDPR, we apply appropriate technical and organizational security measures to protect your data against unauthorized access, alteration, disclosure, loss, or destruction. These measures include encrypted transmission across public networks, tiered access controls, infrastructure monitoring, and secure storage in certified data centers.</p>

@@ -481,9 +481,9 @@ main {
 .screen-shot {
   width: 100%;
   height: auto;
-  aspect-ratio: 468 / 1024;
+  aspect-ratio: 1220 / 2712;
   border-radius: var(--radius-md);
-  border: 1px solid var(--border-color);
+  border: 1px solid var(--border-strong);
   display: block;
   object-fit: cover;
 }
