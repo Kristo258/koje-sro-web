@@ -331,6 +331,141 @@ main {
   color: var(--text-muted);
 }
 
+/* Above-the-fold Founding 50 Offer Callout (visible on mobile & desktop) */
+.founding-hero-card {
+  margin-top: 1.5rem;
+  padding: 1rem 1.15rem;
+  background: var(--surface-color);
+  border: 1px solid rgba(212, 168, 83, 0.55);
+  border-radius: var(--radius-md);
+  display: flex;
+  flex-direction: column;
+  gap: 0.45rem;
+  max-width: 56ch;
+}
+
+.founding-hero-title {
+  font-size: 1rem;
+  font-weight: 800;
+  color: var(--accent-hover);
+  line-height: 1.3;
+}
+
+.founding-hero-text {
+  font-size: 0.92rem;
+  color: var(--text-color);
+  line-height: 1.5;
+  text-wrap: pretty;
+}
+
+.founding-hero-link {
+  display: inline-flex;
+  align-items: center;
+  min-block-size: 44px;
+  align-self: flex-start;
+  color: var(--accent-hover);
+  font-size: 0.92rem;
+  font-weight: 700;
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+
+.founding-hero-link:hover {
+  color: #ffffff;
+}
+
+/* Dedicated Founding 50 Editorial Split */
+.founding-split {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 1.75rem;
+  background: var(--surface-color);
+  border: 1px solid rgba(212, 168, 83, 0.45);
+  border-radius: var(--radius-lg);
+  padding: clamp(1.35rem, 3.5vw, 2.5rem);
+}
+
+@media (min-width: 820px) {
+  .founding-split {
+    grid-template-columns: minmax(0, 1.05fr) minmax(0, 0.95fr);
+    gap: 2.75rem;
+    align-items: start;
+  }
+}
+
+.founding-summary {
+  display: flex;
+  flex-direction: column;
+  gap: 0.95rem;
+}
+
+.founding-summary h2 {
+  font-size: clamp(1.5rem, 1.15rem + 1.4vw, 2.15rem);
+  font-weight: 800;
+  line-height: 1.16;
+  color: #ffffff;
+  text-wrap: balance;
+}
+
+.founding-summary p {
+  color: var(--text-muted);
+  font-size: 0.98rem;
+  max-width: 50ch;
+  text-wrap: pretty;
+}
+
+.founding-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+  align-items: center;
+  margin-top: 0.35rem;
+}
+
+.founding-details {
+  border-top: 1px solid var(--border-strong);
+  padding-top: 1.25rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.85rem;
+}
+
+@media (min-width: 820px) {
+  .founding-details {
+    border-top: none;
+    border-left: 1px solid var(--border-strong);
+    padding-top: 0;
+    padding-left: 2.25rem;
+  }
+}
+
+.founding-details h3 {
+  font-size: 1.05rem;
+  font-weight: 700;
+  color: var(--accent-hover);
+}
+
+.founding-list {
+  list-style: disc;
+  padding-left: 1.25rem;
+  display: grid;
+  gap: 0.55rem;
+  color: var(--text-color);
+  font-size: 0.95rem;
+}
+
+.founding-list li::marker {
+  color: var(--accent-color);
+}
+
+.founding-steps-note {
+  font-size: 0.88rem;
+  color: var(--text-muted);
+  border-top: 1px solid var(--border-color);
+  padding-top: 0.85rem;
+  margin-top: 0.25rem;
+}
+
 /* App Brand Block */
 .app-showcase {
   background: #000000;
