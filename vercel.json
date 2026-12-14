@@ -1,0 +1,25 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "rewrites": [
+    {
+      "source": "/akcie",
+      "destination": "https://api.koje.sk/akcie"
+    },
+    {
+      "source": "/akcie/:path*",
+      "destination": "https://api.koje.sk/akcie/:path*"
+    },
+    {
+      "source": "/sluzba/:path*",
+      "destination": "https://api.koje.sk/sluzba/:path*"
+    },
+    {
+      "source": "/poskytovatel/:path*",
+      "destination": "https://api.koje.sk/poskytovatel/:path*"
+    },
+    {
+      "source": "/legal/:path*",
+      "destination": "https://api.koje.sk/legal/:path*"
+    }
+  ]
+}
