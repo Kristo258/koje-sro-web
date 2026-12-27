@@ -1,0 +1,31 @@
+# kojé – lokálny trh služieb
+
+> Slovenská mobilná aplikácia a platforma spoločnosti kojé s. r. o. (Košice, IČO: 57629251), ktorá prepája zákazníkov s overenými živnostníkmi, remeselníkmi a malými firmami priamo na mape v okolí bez provízie zo zákaziek.
+
+## Hlavné stránky
+- [Hlavná stránka (SK)](https://www.koje.sk/): Prehľad aplikácie kojé, funkcie, ponuka Prvých 50, kategórie služieb, FAQ a firemné údaje kojé s. r. o.
+- [Homepage (EN)](https://www.koje.sk/en/): English overview of the kojé local services marketplace app and kojé s. r. o.
+- [Akciové ponuky služieb](https://www.koje.sk/akcie): Aktuálne zvýhodnené ponuky služieb od poskytovateľov na platforme kojé.
+- [Služby v Košiciach](https://www.koje.sk/sluzby/): Prehľad lokálnych služieb a návodov pre Košice ([Inštalatér](https://www.koje.sk/sluzby/instalater-kosice/), [Elektrikár](https://www.koje.sk/sluzby/elektrikar-kosice/), [Upratovanie](https://www.koje.sk/sluzby/upratovanie-kosice/), [Hodinový manžel](https://www.koje.sk/sluzby/hodinovy-manzel-kosice/), [Oprava spotrebičov](https://www.koje.sk/sluzby/oprava-spotrebicov-kosice/)).
+- [Podpora (SK)](https://www.koje.sk/support.html): Zákaznícka podpora a kontakt na info@koje.sk.
+- [Právne informácie a podmienky](https://www.koje.sk/marketplace/): VOP, ochrana osobných údajov (GDPR), B2B podmienky pre poskytovateľov, vymazanie účtu a 14-dňové odstúpenie od zmluvy.
+
+## Overiteľné firemné údaje
+- Obchodné meno: kojé s. r. o.
+- IČO: 57629251
+- Register: Obchodný register Mestského súdu Košice
+- Sídlo: Bauerova 1205/7, 040 23 Košice – Sídlisko KVP, Slovenská republika
+- FinStat záznam: https://finstat.sk/57629251
+- Kontakt: info@koje.sk, support@koje.sk, security@koje.sk
+- Dozorný orgán: Slovenská obchodná inšpekcia (SOI), Inšpektorát pre Košický kraj, Vrátna 3, 040 65 Košice 1
+- Mobilná aplikácia (Android): https://play.google.com/store/apps/details?id=com.koje.app (verzia pre iOS je v príprave)
+
+## Kľúčové fakty o službe
+- 0 % provízia zo zákaziek; zákazníci platia priamo na IBAN poskytovateľa.
+- Overovanie podnikateľov cez IČO (Register právnických osôb a podnikateľov – RPO).
+- Ochrana súkromia: na mape sa zobrazuje len približný okruh poskytovateľa, nie presná adresa bydliska.
+- Automatické PDF faktúry s bankovým QR kódom Pay by Square.
+- Vzájomné recenzie po dokončenej zákazke (zákazník hodnotí majstra aj majster zákazníka).
+- Pre prvých 50 overených poskytovateľov je balík PROFI navždy zadarmo (bežná cena 2,39 €/mesiac, bez viazanosti).
+- Kategórie služieb: inštalatér, elektrikár, opravár spotrebičov, upratovanie, hodinový manžel, maliarstvo, stolárstvo, sťahovanie, záhrada, krajčírstvo, krása a starostlivosť, doučovanie, starostlivosť o zvieratá, umývanie áut, fotografovanie.
+- Poznámka k názvu: kojé s. r. o. (koje.sk) je slovenský lokálny trh služieb a nesúvisí s nemeckým vývojárom hier „koje“ na Google Play.

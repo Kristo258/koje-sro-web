@@ -798,6 +798,338 @@ main {
   text-underline-offset: 3px;
 }
 
+/* Service Categories Strip */
+.categories-grid {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.6rem;
+}
+
+.category-pill {
+  display: inline-flex;
+  align-items: center;
+  min-block-size: 38px;
+  padding: 0.4rem 0.9rem;
+  border-radius: 999px;
+  background: var(--surface-color);
+  color: var(--text-color);
+  font-size: 0.9rem;
+  font-weight: 500;
+  text-decoration: none;
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.04);
+  transition: background-color 0.15s ease, color 0.15s ease;
+}
+
+a.category-pill:hover {
+  background: var(--surface-elevated);
+  color: var(--accent-hover);
+}
+
+a.category-pill-accent {
+  background: rgba(212, 168, 83, 0.14);
+  color: var(--accent-hover);
+}
+
+a.category-pill-accent:hover {
+  background: rgba(212, 168, 83, 0.24);
+  color: #ffffff;
+}
+
+/* Service Landing Pages (Košice local content hub) */
+.breadcrumb {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.4rem 0.55rem;
+  font-size: 0.88rem;
+  color: var(--text-muted);
+  margin-bottom: 1.5rem;
+}
+
+.breadcrumb a {
+  color: var(--text-muted);
+  text-decoration: none;
+}
+
+.breadcrumb a:hover {
+  color: var(--accent-hover);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+.service-hero {
+  padding-block: clamp(2rem, 4.5vw, 3.5rem);
+  border-bottom: 1px solid var(--border-color);
+}
+
+.service-hero h1 {
+  font-size: clamp(2rem, 1.35rem + 2.4vw, 3.1rem);
+  font-weight: 800;
+  line-height: 1.12;
+  letter-spacing: -0.025em;
+  color: #ffffff;
+  max-width: 22ch;
+  margin-bottom: 1rem;
+}
+
+.service-hero .hero-lead {
+  max-width: 64ch;
+}
+
+.districts-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  list-style: none;
+  margin-top: 1rem;
+}
+
+.districts-list li {
+  padding: 0.3rem 0.75rem;
+  border-radius: 999px;
+  background: var(--surface-elevated);
+  color: var(--text-muted);
+  font-size: 0.86rem;
+}
+
+.service-cards-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 1.1rem;
+}
+
+@media (min-width: 640px) {
+  .service-cards-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (min-width: 960px) {
+  .service-cards-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}
+
+.service-hub-card {
+  display: flex;
+  flex-direction: column;
+  gap: 0.6rem;
+  background: var(--surface-color);
+  border-radius: var(--radius-lg);
+  padding: 1.5rem;
+  text-decoration: none;
+  color: inherit;
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.04);
+  transition: background-color 0.15s ease, transform 0.15s ease;
+}
+
+.service-hub-card:hover {
+  background: var(--surface-elevated);
+  transform: translateY(-2px);
+}
+
+.service-hub-card h2,
+.service-hub-card h3 {
+  font-size: 1.15rem;
+  font-weight: 700;
+  color: #ffffff;
+}
+
+.service-hub-card p {
+  font-size: 0.93rem;
+  color: var(--text-muted);
+  flex: 1;
+}
+
+.service-hub-card .card-cta {
+  font-size: 0.9rem;
+  font-weight: 600;
+  color: var(--accent-hover);
+  margin-top: 0.35rem;
+}
+
+.checklist-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 1.25rem;
+}
+
+@media (min-width: 760px) {
+  .checklist-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+.checklist-card {
+  background: var(--surface-color);
+  border-radius: var(--radius-lg);
+  padding: clamp(1.35rem, 2.5vw, 1.85rem);
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.04);
+}
+
+.checklist-card h3 {
+  font-size: 1.1rem;
+  font-weight: 700;
+  color: #ffffff;
+  margin-bottom: 0.8rem;
+}
+
+.checklist-card ul {
+  list-style: none;
+  display: grid;
+  gap: 0.6rem;
+}
+
+.checklist-card li {
+  position: relative;
+  padding-inline-start: 1.25rem;
+  color: var(--text-muted);
+  font-size: 0.94rem;
+}
+
+.checklist-card li::before {
+  content: '';
+  position: absolute;
+  left: 0;
+  top: 0.58rem;
+  width: 6px;
+  height: 6px;
+  border-radius: 999px;
+  background: var(--accent-color);
+}
+
+.related-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.65rem;
+  margin-top: 0.75rem;
+}
+
+.categories-note {
+  margin-top: 1.25rem;
+  font-size: 0.95rem;
+  color: var(--text-muted);
+  max-width: 66ch;
+}
+
+.categories-note a {
+  color: var(--accent-hover);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+/* Editorial Comparison Table (kojé vs traditional search) */
+.compare-table-wrap {
+  width: 100%;
+  overflow-x: auto;
+  border-radius: var(--radius-lg);
+  background: var(--surface-color);
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.04);
+}
+
+.compare-table {
+  width: 100%;
+  min-width: 560px;
+  border-collapse: collapse;
+  text-align: start;
+  font-size: 0.94rem;
+}
+
+.compare-table th,
+.compare-table td {
+  padding: 0.95rem 1.15rem;
+  border-bottom: 1px solid var(--border-color);
+  vertical-align: top;
+}
+
+.compare-table thead th {
+  color: #ffffff;
+  font-weight: 700;
+  background: var(--surface-elevated);
+}
+
+.compare-table tbody th {
+  color: #ffffff;
+  font-weight: 600;
+  width: 30%;
+}
+
+.compare-table tbody td {
+  color: var(--text-muted);
+}
+
+.compare-table tbody td strong {
+  color: var(--accent-hover);
+  font-weight: 600;
+}
+
+.compare-table tbody tr:last-child th,
+.compare-table tbody tr:last-child td {
+  border-bottom: none;
+}
+
+/* FAQ Accordion (semantic details/summary, no JS required) */
+.faq-list {
+  display: grid;
+  gap: 0.75rem;
+}
+
+.faq-item {
+  background: var(--surface-color);
+  border-radius: var(--radius-md);
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.04);
+  overflow: hidden;
+}
+
+.faq-item summary {
+  list-style: none;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  min-block-size: 52px;
+  padding: 1rem 1.25rem;
+  font-size: 1rem;
+  font-weight: 600;
+  color: #ffffff;
+}
+
+.faq-item summary::-webkit-details-marker {
+  display: none;
+}
+
+.faq-item summary::after {
+  content: '+';
+  flex-shrink: 0;
+  font-size: 1.35rem;
+  font-weight: 400;
+  line-height: 1;
+  color: var(--accent-color);
+  transition: transform 0.15s ease;
+}
+
+.faq-item[open] summary::after {
+  content: '−';
+}
+
+.faq-answer {
+  padding: 0 1.25rem 1.2rem 1.25rem;
+  color: var(--text-muted);
+  font-size: 0.95rem;
+  line-height: 1.65;
+  max-width: 72ch;
+}
+
+.faq-answer a {
+  color: var(--accent-hover);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+.faq-answer strong {
+  color: #ffffff;
+}
+
 /* Subpages Shared Grid & Cards */
 .info-grid {
   display: grid;

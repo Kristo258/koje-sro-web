@@ -1,0 +1,239 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:xhtml="http://www.w3.org/1999/xhtml">
+  <!-- Homepage SK / EN -->
+  <url>
+    <loc>https://www.koje.sk/</loc>
+    <lastmod>2026-12-27</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>1.0</priority>
+    <xhtml:link rel="alternate" hreflang="sk" href="https://www.koje.sk/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.koje.sk/en/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.koje.sk/" />
+  </url>
+  <url>
+    <loc>https://www.koje.sk/en/</loc>
+    <lastmod>2026-12-27</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="sk" href="https://www.koje.sk/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.koje.sk/en/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.koje.sk/" />
+  </url>
+
+  <!-- Public Deals Showcase (proxied from api.koje.sk) -->
+  <url>
+    <loc>https://www.koje.sk/akcie</loc>
+    <lastmod>2026-12-27</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+
+  <!-- Košice Local Service Landing Pages -->
+  <url>
+    <loc>https://www.koje.sk/sluzby/</loc>
+    <lastmod>2026-12-27</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://www.koje.sk/sluzby/instalater-kosice/</loc>
+    <lastmod>2026-12-27</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://www.koje.sk/sluzby/elektrikar-kosice/</loc>
+    <lastmod>2026-12-27</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://www.koje.sk/sluzby/upratovanie-kosice/</loc>
+    <lastmod>2026-12-27</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://www.koje.sk/sluzby/hodinovy-manzel-kosice/</loc>
+    <lastmod>2026-12-27</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://www.koje.sk/sluzby/oprava-spotrebicov-kosice/</loc>
+    <lastmod>2026-12-27</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+
+  <!-- Marketplace Legal Hub -->
+  <url>
+    <loc>https://www.koje.sk/marketplace/</loc>
+    <lastmod>2026-12-27</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="sk" href="https://www.koje.sk/marketplace/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.koje.sk/en/marketplace/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.koje.sk/marketplace/" />
+  </url>
+  <url>
+    <loc>https://www.koje.sk/en/marketplace/</loc>
+    <lastmod>2026-12-27</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="sk" href="https://www.koje.sk/marketplace/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.koje.sk/en/marketplace/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.koje.sk/marketplace/" />
+  </url>
+
+  <!-- Support -->
+  <url>
+    <loc>https://www.koje.sk/support.html</loc>
+    <lastmod>2026-12-27</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="sk" href="https://www.koje.sk/support.html" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.koje.sk/en/support.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.koje.sk/support.html" />
+  </url>
+  <url>
+    <loc>https://www.koje.sk/en/support.html</loc>
+    <lastmod>2026-12-27</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="sk" href="https://www.koje.sk/support.html" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.koje.sk/en/support.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.koje.sk/support.html" />
+  </url>
+
+  <!-- Marketplace Legal Documents -->
+  <url>
+    <loc>https://www.koje.sk/marketplace/privacy-policy.html</loc>
+    <lastmod>2026-12-27</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.5</priority>
+    <xhtml:link rel="alternate" hreflang="sk" href="https://www.koje.sk/marketplace/privacy-policy.html" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.koje.sk/en/marketplace/privacy-policy.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.koje.sk/marketplace/privacy-policy.html" />
+  </url>
+  <url>
+    <loc>https://www.koje.sk/en/marketplace/privacy-policy.html</loc>
+    <lastmod>2026-12-27</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.4</priority>
+    <xhtml:link rel="alternate" hreflang="sk" href="https://www.koje.sk/marketplace/privacy-policy.html" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.koje.sk/en/marketplace/privacy-policy.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.koje.sk/marketplace/privacy-policy.html" />
+  </url>
+  <url>
+    <loc>https://www.koje.sk/marketplace/terms-of-service.html</loc>
+    <lastmod>2026-12-27</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.5</priority>
+    <xhtml:link rel="alternate" hreflang="sk" href="https://www.koje.sk/marketplace/terms-of-service.html" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.koje.sk/en/marketplace/terms-of-service.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.koje.sk/marketplace/terms-of-service.html" />
+  </url>
+  <url>
+    <loc>https://www.koje.sk/en/marketplace/terms-of-service.html</loc>
+    <lastmod>2026-12-27</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.4</priority>
+    <xhtml:link rel="alternate" hreflang="sk" href="https://www.koje.sk/marketplace/terms-of-service.html" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.koje.sk/en/marketplace/terms-of-service.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.koje.sk/marketplace/terms-of-service.html" />
+  </url>
+  <url>
+    <loc>https://www.koje.sk/marketplace/provider-terms.html</loc>
+    <lastmod>2026-12-27</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.5</priority>
+    <xhtml:link rel="alternate" hreflang="sk" href="https://www.koje.sk/marketplace/provider-terms.html" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.koje.sk/en/marketplace/provider-terms.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.koje.sk/marketplace/provider-terms.html" />
+  </url>
+  <url>
+    <loc>https://www.koje.sk/en/marketplace/provider-terms.html</loc>
+    <lastmod>2026-12-27</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.4</priority>
+    <xhtml:link rel="alternate" hreflang="sk" href="https://www.koje.sk/marketplace/provider-terms.html" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.koje.sk/en/marketplace/provider-terms.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.koje.sk/marketplace/provider-terms.html" />
+  </url>
+  <url>
+    <loc>https://www.koje.sk/marketplace/delete-account.html</loc>
+    <lastmod>2026-12-27</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.3</priority>
+    <xhtml:link rel="alternate" hreflang="sk" href="https://www.koje.sk/marketplace/delete-account.html" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.koje.sk/en/marketplace/delete-account.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.koje.sk/marketplace/delete-account.html" />
+  </url>
+  <url>
+    <loc>https://www.koje.sk/en/marketplace/delete-account.html</loc>
+    <lastmod>2026-12-27</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.3</priority>
+    <xhtml:link rel="alternate" hreflang="sk" href="https://www.koje.sk/marketplace/delete-account.html" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.koje.sk/en/marketplace/delete-account.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.koje.sk/marketplace/delete-account.html" />
+  </url>
+  <url>
+    <loc>https://www.koje.sk/marketplace/withdrawal-form.html</loc>
+    <lastmod>2026-12-27</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.3</priority>
+    <xhtml:link rel="alternate" hreflang="sk" href="https://www.koje.sk/marketplace/withdrawal-form.html" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.koje.sk/en/marketplace/withdrawal-form.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.koje.sk/marketplace/withdrawal-form.html" />
+  </url>
+  <url>
+    <loc>https://www.koje.sk/en/marketplace/withdrawal-form.html</loc>
+    <lastmod>2026-12-27</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.3</priority>
+    <xhtml:link rel="alternate" hreflang="sk" href="https://www.koje.sk/marketplace/withdrawal-form.html" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.koje.sk/en/marketplace/withdrawal-form.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.koje.sk/marketplace/withdrawal-form.html" />
+  </url>
+
+  <!-- General Company Legal Documents -->
+  <url>
+    <loc>https://www.koje.sk/privacy-policy.html</loc>
+    <lastmod>2026-12-27</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.4</priority>
+    <xhtml:link rel="alternate" hreflang="sk" href="https://www.koje.sk/privacy-policy.html" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.koje.sk/en/privacy-policy.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.koje.sk/privacy-policy.html" />
+  </url>
+  <url>
+    <loc>https://www.koje.sk/en/privacy-policy.html</loc>
+    <lastmod>2026-12-27</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.3</priority>
+    <xhtml:link rel="alternate" hreflang="sk" href="https://www.koje.sk/privacy-policy.html" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.koje.sk/en/privacy-policy.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.koje.sk/privacy-policy.html" />
+  </url>
+  <url>
+    <loc>https://www.koje.sk/terms-of-service.html</loc>
+    <lastmod>2026-12-27</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.4</priority>
+    <xhtml:link rel="alternate" hreflang="sk" href="https://www.koje.sk/terms-of-service.html" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.koje.sk/en/terms-of-service.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.koje.sk/terms-of-service.html" />
+  </url>
+  <url>
+    <loc>https://www.koje.sk/en/terms-of-service.html</loc>
+    <lastmod>2026-12-27</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.3</priority>
+    <xhtml:link rel="alternate" hreflang="sk" href="https://www.koje.sk/terms-of-service.html" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.koje.sk/en/terms-of-service.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.koje.sk/terms-of-service.html" />
+  </url>
+</urlset>

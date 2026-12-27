@@ -1,0 +1,6 @@
+Contact: mailto:security@koje.sk
+Contact: mailto:support@koje.sk
+Expires: 2027-12-31T23:59:59.000Z
+Preferred-Languages: sk, en
+Canonical: https://www.koje.sk/.well-known/security.txt
+Policy: https://www.koje.sk/marketplace/privacy-policy.html
