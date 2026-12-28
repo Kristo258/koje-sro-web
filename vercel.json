@@ -2,6 +2,14 @@
   "$schema": "https://openapi.vercel.sh/vercel.json",
   "rewrites": [
     {
+      "source": "/ponuky",
+      "destination": "https://api.koje.sk/ponuky"
+    },
+    {
+      "source": "/ponuky/:path*",
+      "destination": "https://api.koje.sk/ponuky/:path*"
+    },
+    {
       "source": "/akcie",
       "destination": "https://api.koje.sk/akcie"
     },
@@ -24,7 +32,7 @@
   ],
   "headers": [
     {
-      "source": "/((?!akcie|sluzba|poskytovatel|legal).*)",
+      "source": "/((?!ponuky|akcie|sluzba|poskytovatel|legal).*)",
       "headers": [
         {
           "key": "Strict-Transport-Security",

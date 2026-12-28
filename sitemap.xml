@@ -21,12 +21,24 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.koje.sk/" />
   </url>
 
-  <!-- Public Deals Showcase (proxied from api.koje.sk) -->
+  <!-- Published Provider Offers (proxied from api.koje.sk) -->
   <url>
-    <loc>https://www.koje.sk/akcie</loc>
-    <lastmod>2026-12-27</lastmod>
+    <loc>https://www.koje.sk/ponuky</loc>
+    <lastmod>2026-12-28</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="sk" href="https://www.koje.sk/ponuky" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.koje.sk/ponuky?lang=en" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.koje.sk/ponuky" />
+  </url>
+  <url>
+    <loc>https://www.koje.sk/ponuky?lang=en</loc>
+    <lastmod>2026-12-28</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="sk" href="https://www.koje.sk/ponuky" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.koje.sk/ponuky?lang=en" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.koje.sk/ponuky" />
   </url>
 
   <!-- Košice Local Service Landing Pages -->

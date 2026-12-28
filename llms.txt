@@ -5,7 +5,7 @@
 ## Hlavné stránky
 - [Hlavná stránka (SK)](https://www.koje.sk/): Prehľad aplikácie kojé, funkcie, ponuka Prvých 50, kategórie služieb, FAQ a firemné údaje kojé s. r. o.
 - [Homepage (EN)](https://www.koje.sk/en/): English overview of the kojé local services marketplace app and kojé s. r. o.
-- [Akciové ponuky služieb](https://www.koje.sk/akcie): Aktuálne zvýhodnené ponuky služieb od poskytovateľov na platforme kojé.
+- [Zverejnené ponuky služieb](https://www.koje.sk/ponuky): Ponuky služieb, ktoré poskytovatelia dobrovoľne zverejnili z aplikácie kojé.
 - [Služby v Košiciach](https://www.koje.sk/sluzby/): Prehľad lokálnych služieb a návodov pre Košice ([Inštalatér](https://www.koje.sk/sluzby/instalater-kosice/), [Elektrikár](https://www.koje.sk/sluzby/elektrikar-kosice/), [Upratovanie](https://www.koje.sk/sluzby/upratovanie-kosice/), [Hodinový manžel](https://www.koje.sk/sluzby/hodinovy-manzel-kosice/), [Oprava spotrebičov](https://www.koje.sk/sluzby/oprava-spotrebicov-kosice/)).
 - [Podpora (SK)](https://www.koje.sk/support.html): Zákaznícka podpora a kontakt na info@koje.sk.
 - [Právne informácie a podmienky](https://www.koje.sk/marketplace/): VOP, ochrana osobných údajov (GDPR), B2B podmienky pre poskytovateľov, vymazanie účtu a 14-dňové odstúpenie od zmluvy.
