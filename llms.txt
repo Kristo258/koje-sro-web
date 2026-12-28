@@ -20,6 +20,11 @@
 - Dozorný orgán: Slovenská obchodná inšpekcia (SOI), Inšpektorát pre Košický kraj, Vrátna 3, 040 65 Košice 1
 - Mobilná aplikácia (Android): https://play.google.com/store/apps/details?id=com.koje.app (verzia pre iOS je v príprave)
 
+## Ako to celé prebieha (bez platby vopred)
+- **Zákazník:** vyberie majstra na mape alebo zadá nezáväzný dopyt s fotkami → dohodne si rozsah, termín a cenu v chate → až po prijatí ponuky vznikne objednávka → majster urobí prácu → zákazník **platí až po dokončení práce priamo majstrovi** (v hotovosti alebo na IBAN) → pridá recenziu.
+- **Poskytovateľ:** registruje sa a overí IČO → pridá prvú službu (Prvých 50 má PROFI navždy zdarma) → vidí otvorené dopyty v okolí na mape a pošle ponuku → po vykonaní práce dostane **100 % ceny priamo od zákazníka (0 % provízia)**.
+- **Dôležité k platbám:** platba **nemusí** prebehnúť cez aplikáciu kojé. kojé nezadržiava ani nespracúva platby za služby. Evidencia platby, PDF faktúra a QR kód Pay by Square sú len dobrovoľné pomôcky pre štatistiky poskytovateľa, poriadok v zákazkách a zjednodušenie úhrady/dokladu pre zákazníka.
+
 ## Kľúčové fakty o službe
 - 0 % provízia zo zákaziek; zákazníci platia priamo na IBAN poskytovateľa.
 - Overovanie podnikateľov cez IČO (Register právnických osôb a podnikateľov – RPO).

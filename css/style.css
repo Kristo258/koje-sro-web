@@ -1130,6 +1130,86 @@ a.category-pill-accent:hover {
   color: #ffffff;
 }
 
+/* Step-by-Step Workflow (Customer & Provider) */
+.workflow-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 1.25rem;
+}
+
+@media (min-width: 760px) {
+  .workflow-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+.workflow-card {
+  background: var(--surface-color);
+  border-radius: var(--radius-lg);
+  padding: clamp(1.4rem, 3vw, 2rem);
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.04);
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.workflow-card h3 {
+  font-size: 1.25rem;
+  font-weight: 700;
+  color: #ffffff;
+  line-height: 1.25;
+}
+
+.workflow-steps {
+  list-style: none;
+  counter-reset: wf-step;
+  display: grid;
+  gap: 0.9rem;
+}
+
+.workflow-steps li {
+  counter-increment: wf-step;
+  display: grid;
+  grid-template-columns: 2rem minmax(0, 1fr);
+  gap: 0.75rem;
+  align-items: start;
+  color: var(--text-muted);
+  font-size: 0.95rem;
+  line-height: 1.55;
+}
+
+.workflow-steps li::before {
+  content: counter(wf-step);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 2rem;
+  height: 2rem;
+  border-radius: 999px;
+  background: rgba(212, 168, 83, 0.14);
+  color: var(--accent-hover);
+  font-size: 0.88rem;
+  font-weight: 700;
+}
+
+.workflow-steps li strong {
+  color: #ffffff;
+}
+
+.workflow-reassurance {
+  margin-top: 1.25rem;
+  background: color-mix(in oklab, var(--accent-color) 8%, var(--surface-color));
+  border-radius: var(--radius-md);
+  padding: 1.15rem 1.35rem;
+  color: var(--text-muted);
+  font-size: 0.95rem;
+  line-height: 1.6;
+}
+
+.workflow-reassurance strong {
+  color: #ffffff;
+}
+
 /* Subpages Shared Grid & Cards */
 .info-grid {
   display: grid;
